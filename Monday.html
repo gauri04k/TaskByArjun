@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monday Task</title>
+</head>
+
+<body>
+    <script>
+        //sort string
+        let names = ["gauri", "prinkal", "archana"];
+        names.sort();
+        console.log(names);
+        //sort numbers
+        let ages = [54, 45, 67, 0, 11];
+        ages.sort();
+        console.log(ages);
+        //reverse array 
+        let name = ['gauri', 'prinkal', 'maria', 'tinky'];
+        name.reverse();
+        console.log(name);
+
+        //1. create an empty shopping list 
+        let shoppingList = [];
+
+
+        //2.Add Milk ,Bread, and Apples
+        shoppingList.push("Milk", "Bread", "Apple");
+
+        //3. Update"bread" with bananas and eggs
+        shoppingList.splice(1, 1, "Bananas", "Eggs");
+
+        // remove 1 item at index 1 and adds two items
+
+        //4.Remove lasttem and output it
+        let removeItem = shoppingList.pop();
+        console.log("Removed:", removeItem);
+
+        //sort the list alphabetically
+        shoppingList.sort();
+
+        //6.Find index of milk
+        console.log("Index of Milk:", shoppingList.indexOf("Milk"));
+
+        //7. After Bananas,add Carrots and Lettuce
+
+        let bananaIndex = shoppingList.indexOf('Bananas');
+        shoppingList.splice(bananaIndex + 1, 0, "Carrots", "Lettuce");
+
+        //8. New list Juice and Pop
+
+        let Newlist = ["juice", "pop"];
+
+        //9. combine lists ->add newList twice at end
+        shoppingList = shoppingList.concat(Newlist, Newlist);
+
+        //10 Get last index of pop
+        console.log("Last index of pop:", shoppingList.lastIndexOf("pop"));
+
+        //11.Final Output
+
+        console.log("Final List:", shoppingList);
+    </script>
+
+
+</body>
+
+</html>
